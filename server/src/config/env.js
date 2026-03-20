@@ -1,0 +1,10 @@
+function getEnvConfig() {
+  return {
+    nodeEnv: process.env.NODE_ENV || "development",
+    port: Number(process.env.PORT) || 5000,
+    clientOrigin: process.env.CLIENT_ORIGIN || "http://localhost:5173",
+    jwtSecret: process.env.JWT_SECRET || "dev-only-secret-change-me",
+  };
+}
+
+module.exports = { getEnvConfig };
